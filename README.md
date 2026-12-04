@@ -23,6 +23,7 @@
 - [التثبيت](#التثبيت)
 - [إذا لم تعمل اللعبة بعد التثبيت](#إذا-لم-تعمل-اللعبة-بعد-التثبيت)
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسئلة شائعة](#أسئلة-شائعة)
 - [حدود التعريب](#حدود-التعريب)
@@ -117,6 +118,29 @@ ba5577d521f2573d05c9d74d0b5e33212e8ecf6ac2e09a19e4c3f64689519a49
 ```bat
 python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip Curse_of_Resthaven_Arabic_v1.2.zip
 ```
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-dialogue-market.webp"><img src="docs/screenshots/02-dialogue-market.webp" width="420"></a><br><sub>الحوارات وأسماء المتكلمين</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-food-market.webp"><img src="docs/screenshots/03-food-market.webp" width="420"></a><br><sub>سوق الغذاء والتجارة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-dialogue-port.webp"><img src="docs/screenshots/04-dialogue-port.webp" width="420"></a><br><sub>حوارات الميناء</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-map.webp"><img src="docs/screenshots/05-map.webp" width="420"></a><br><sub>خريطة مخبأ هاستينغز</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-dialogue-governor.webp"><img src="docs/screenshots/06-dialogue-governor.webp" width="420"></a><br><sub>حوارات الحاكم في الحانة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/07-narration.webp"><img src="docs/screenshots/07-narration.webp" width="420"></a><br><sub>سرد القصة وبطاقات الاختيار</sub></td>
+<td align="center" width="50%"></td>
+</tr>
+</table>
 
 ## الإزالة والاستعادة
 
