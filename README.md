@@ -9,7 +9,7 @@
 ![المحرك](https://img.shields.io/badge/engine-Unity-6e40c9?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.3**](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -40,8 +40,8 @@
 | **المعرّف على Steam** | [3796150](https://store.steampowered.com/app/3796150) |
 | **المنصة** | Steam · Windows |
 | **المحرك** | Unity (Addressables) |
-| **الإصدار** | v1.2 — 2026-12-04 |
-| **حجم التعريب** | 1.36 غ.ب |
+| **الإصدار** | v1.3 — 2026-12-13 |
+| **حجم التعريب** | 1.33 غ.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -104,19 +104,19 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال، والحزمة كبيرة. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile Curse_of_Resthaven_Arabic_v1.2.zip SHA256
+certutil -hashfile Curse_of_Resthaven_Arabic_v1.3.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-ba5577d521f2573d05c9d74d0b5e33212e8ecf6ac2e09a19e4c3f64689519a49
+ae859fad7adccd95f58ae4900b5105c66657eb656e7101f2e9c777b4d43b8bd9
 ```
 
 أو استخدم السكربت المرفق ليتحقق من كل ملف في `SHA256SUMS.txt`:
 
 ```bat
-python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip Curse_of_Resthaven_Arabic_v1.2.zip
+python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip Curse_of_Resthaven_Arabic_v1.3.zip
 ```
 
 ## لقطات من اللعبة
@@ -173,6 +173,10 @@ python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip 
 
 ## سجل التغييرات
 
+### v1.3 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.2 — 2026-12-04
 
 - أُصلح ظهور وسم الصوت `[vo="…"]` كنص اسم متكلم في بعض أسطر السرد.
@@ -212,6 +216,6 @@ Install: close the game, keep the pack folder intact (exe + `manifest.json` + `p
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/releases). Remove the added files to uninstall.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip Curse_of_Resthaven_Arabic_v1.2.zip`.
+- **Integrity:** compare the archive with `SHA256SUMS.txt`, or run `python tools/verify_sha256.py <folder> --zip Curse_of_Resthaven_Arabic_v1.3.zip`.
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
 Broken text or a black screen? Open an [issue](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic/issues/new/choose) and we will fix it.
